@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectRoot>$(MSBuildThisFileDirectory)..\..\..\..\</ProjectRoot>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{7598b30f-0877-486c-8f8d-d9a349e964be}</ProjectGuid>
+    <RootNamespace>directx11</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>directx11</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+  </PropertyGroup>
+  <PropertyGroup>
+    <IncludePath>$(ProjectRoot)framework;$(ProjectRoot)thirdparty;$(ProjectRoot)thirdparty\imgui;$(ProjectRoot)thirdparty\freetype\include;$(IncludePath)</IncludePath>
+    <LibraryPath>$(ProjectRoot)thirdparty\freetype;$(LibraryPath)</LibraryPath>
+    <OutDir>$(ProjectRoot)build\bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectRoot)build\obj\directx11\$(Platform)\$(Configuration)\</IntDir>
+    <TargetName>directx11</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectRoot)framework;$(ProjectRoot)thirdparty;$(ProjectRoot)thirdparty\imgui;$(ProjectRoot)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectRoot)thirdparty\freetype;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectRoot)framework;$(ProjectRoot)thirdparty;$(ProjectRoot)thirdparty\imgui;$(ProjectRoot)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectRoot)thirdparty\freetype;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectRoot)framework;$(ProjectRoot)thirdparty;$(ProjectRoot)thirdparty\imgui;$(ProjectRoot)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectRoot)thirdparty\freetype;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectRoot)framework;$(ProjectRoot)thirdparty;$(ProjectRoot)thirdparty\imgui;$(ProjectRoot)thirdparty\freetype\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;freetype.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectRoot)thirdparty\freetype;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\..\framework\gui.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\fonts.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\resources.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\overlay\drag.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\pages\pages.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\render\menu_composite.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\avatar.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\cover.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\logo.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\shadow_texture.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\tab_icons.cpp" />
+    <ClCompile Include="..\..\..\..\framework\helpers\theme\accent.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\checkbox.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\child.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\color_edit.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\dropdown.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\keybind.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\music.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\profile.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\search.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\shadow.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\sidebar.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\slider.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\topbar.cpp" />
+    <ClCompile Include="..\..\..\..\framework\widgets\watermark.cpp" />
+    <ClCompile Include="..\..\imgui.cpp" />
+    <ClCompile Include="..\..\imgui_demo.cpp" />
+    <ClCompile Include="..\..\imgui_draw.cpp" />
+    <ClCompile Include="..\..\imgui_freetype.cpp" />
+    <ClCompile Include="..\..\imgui_tables.cpp" />
+    <ClCompile Include="..\..\imgui_widgets.cpp" />
+    <ClCompile Include="..\..\backend\imgui_impl_dx11.cpp" />
+    <ClCompile Include="..\..\backend\imgui_impl_win32.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="..\..\..\spotify\spotify.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\framework\data\fonts\bytes\inter_bold.h" />
+    <ClInclude Include="..\..\..\..\framework\data\fonts\bytes\inter_regular.h" />
+    <ClInclude Include="..\..\..\..\framework\data\icons\icons.h" />
+    <ClInclude Include="..\..\..\..\framework\data\images\avatar.h" />
+    <ClInclude Include="..\..\..\..\framework\data\images\logo.h" />
+    <ClInclude Include="..\..\..\..\framework\headers\fonts.h" />
+    <ClInclude Include="..\..\..\..\framework\headers\gui.h" />
+    <ClInclude Include="..\..\..\..\framework\headers\widgets.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\animation\menu_transition.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\logs\console.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\overlay\drag.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\pages\pages.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\render\menu_composite.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\text\text.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\avatar.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\cover.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\logo.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\shadow_texture.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\tab_icons.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\upload.h" />
+    <ClInclude Include="..\..\..\..\framework\helpers\theme\accent.h" />
+    <ClInclude Include="..\..\..\..\framework\settings\color.h" />
+    <ClInclude Include="..\..\..\..\framework\settings\element.h" />
+    <ClInclude Include="..\..\..\..\framework\settings\variables.h" />
+    <ClInclude Include="..\..\imconfig.h" />
+    <ClInclude Include="..\..\imgui.h" />
+    <ClInclude Include="..\..\imgui_freetype.h" />
+    <ClInclude Include="..\..\imgui_internal.h" />
+    <ClInclude Include="..\..\imstb_rectpack.h" />
+    <ClInclude Include="..\..\imstb_textedit.h" />
+    <ClInclude Include="..\..\imstb_truetype.h" />
+    <ClInclude Include="..\..\backend\imgui_impl_dx11.h" />
+    <ClInclude Include="..\..\backend\imgui_impl_win32.h" />
+    <ClInclude Include="..\..\..\nanosvg\nanosvg.h" />
+    <ClInclude Include="..\..\..\nanosvg\nanosvgrast.h" />
+    <ClInclude Include="..\..\..\spotify\spotify.h" />
+    <ClInclude Include="..\..\..\stb\stb_image.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

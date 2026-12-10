@@ -1,0 +1,303 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="framework">
+      <UniqueIdentifier>{d5350a42-17a5-56c3-94f1-de292bb7e0b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data">
+      <UniqueIdentifier>{a953808e-fa25-5bd3-bf86-363efe0d97ad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\fonts">
+      <UniqueIdentifier>{2b7ef3c1-bf1a-5081-9c54-45b7745c6263}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\fonts\bytes">
+      <UniqueIdentifier>{6256cfc2-e070-57a1-bf04-ffaff70b519b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\icons">
+      <UniqueIdentifier>{371b3750-3513-5642-bf93-efeb585f4437}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\data\images">
+      <UniqueIdentifier>{77058006-dedb-5986-9cd3-c6a80c5a9ef7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\headers">
+      <UniqueIdentifier>{9518fcc5-e24a-5d14-a63a-46acc5065b0d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers">
+      <UniqueIdentifier>{ff91a680-4cb6-573a-bc8f-a315543a5493}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\animation">
+      <UniqueIdentifier>{e80bccc9-86f1-588d-876c-e31760f764eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\logs">
+      <UniqueIdentifier>{586f200d-26f1-55ea-b77e-26cb989cd302}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\overlay">
+      <UniqueIdentifier>{b3e31ba2-25e1-5aec-a13c-6798ff0343bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\pages">
+      <UniqueIdentifier>{30fb777f-a514-57c0-95f8-2b3f22da9033}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\render">
+      <UniqueIdentifier>{be7cb163-7b45-5072-af77-40abda20e71e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\text">
+      <UniqueIdentifier>{3b9e1f2a-6c4d-5e8f-9a1b-2c3d4e5f6a7b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\texture">
+      <UniqueIdentifier>{6577dcb1-80ef-5b68-92bb-e51c88fe733e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\helpers\theme">
+      <UniqueIdentifier>{f3a91428-d76d-53d3-9eeb-737c4c0f7049}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\settings">
+      <UniqueIdentifier>{5538c68e-67be-52e8-8fa4-0f3c9dd0afcb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="framework\widgets">
+      <UniqueIdentifier>{f5d4a6ba-f4ff-5d48-9ec0-c52c66426285}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty">
+      <UniqueIdentifier>{fe1fd78a-6620-5758-9157-6f549d146445}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui">
+      <UniqueIdentifier>{c122fe19-b0ee-58d2-b8e1-4922385237e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui\backend">
+      <UniqueIdentifier>{40a2d8a2-39ff-5891-bb1a-dbeb58d4c0ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui\examples">
+      <UniqueIdentifier>{613ed940-d7e7-583c-b669-b68a5adc0360}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\imgui\examples\example_win32_directx11">
+      <UniqueIdentifier>{ee6d5007-31fc-5627-818b-6271c1a67903}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\nanosvg">
+      <UniqueIdentifier>{ba779aee-0e04-5d02-8c2a-910894c11de5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\spotify">
+      <UniqueIdentifier>{602d0317-ecd9-5a14-87cd-d529d20199fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="thirdparty\stb">
+      <UniqueIdentifier>{3dd20730-e516-5e8e-a612-81a5ec3f62bd}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\..\..\..\framework\gui.cpp">
+      <Filter>framework</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\fonts.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\resources.cpp">
+      <Filter>framework\helpers</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\overlay\drag.cpp">
+      <Filter>framework\helpers\overlay</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\pages\pages.cpp">
+      <Filter>framework\helpers\pages</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\render\menu_composite.cpp">
+      <Filter>framework\helpers\render</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\avatar.cpp">
+      <Filter>framework\helpers\texture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\cover.cpp">
+      <Filter>framework\helpers\texture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\logo.cpp">
+      <Filter>framework\helpers\texture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\shadow_texture.cpp">
+      <Filter>framework\helpers\texture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\texture\tab_icons.cpp">
+      <Filter>framework\helpers\texture</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\helpers\theme\accent.cpp">
+      <Filter>framework\helpers\theme</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\checkbox.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\child.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\color_edit.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\dropdown.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\keybind.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\music.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\profile.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\search.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\shadow.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\sidebar.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\slider.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\topbar.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\..\framework\widgets\watermark.cpp">
+      <Filter>framework\widgets</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_demo.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_draw.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_freetype.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_tables.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\imgui_widgets.cpp">
+      <Filter>thirdparty\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\backend\imgui_impl_dx11.cpp">
+      <Filter>thirdparty\imgui\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\backend\imgui_impl_win32.cpp">
+      <Filter>thirdparty\imgui\backend</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>thirdparty\imgui\examples\example_win32_directx11</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\spotify\spotify.cpp">
+      <Filter>thirdparty\spotify</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\..\..\..\framework\data\fonts\bytes\inter_bold.h">
+      <Filter>framework\data\fonts\bytes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\data\fonts\bytes\inter_regular.h">
+      <Filter>framework\data\fonts\bytes</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\data\icons\icons.h">
+      <Filter>framework\data\icons</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\data\images\avatar.h">
+      <Filter>framework\data\images</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\data\images\logo.h">
+      <Filter>framework\data\images</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\headers\fonts.h">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\headers\gui.h">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\headers\widgets.h">
+      <Filter>framework\headers</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\animation\menu_transition.h">
+      <Filter>framework\helpers\animation</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\logs\console.h">
+      <Filter>framework\helpers\logs</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\overlay\drag.h">
+      <Filter>framework\helpers\overlay</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\pages\pages.h">
+      <Filter>framework\helpers\pages</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\render\menu_composite.h">
+      <Filter>framework\helpers\render</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\text\text.h">
+      <Filter>framework\helpers\text</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\avatar.h">
+      <Filter>framework\helpers\texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\cover.h">
+      <Filter>framework\helpers\texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\logo.h">
+      <Filter>framework\helpers\texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\shadow_texture.h">
+      <Filter>framework\helpers\texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\tab_icons.h">
+      <Filter>framework\helpers\texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\texture\upload.h">
+      <Filter>framework\helpers\texture</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\helpers\theme\accent.h">
+      <Filter>framework\helpers\theme</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\settings\color.h">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\settings\element.h">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\..\framework\settings\variables.h">
+      <Filter>framework\settings</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imconfig.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_freetype.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imgui_internal.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imstb_rectpack.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imstb_textedit.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\imstb_truetype.h">
+      <Filter>thirdparty\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\backend\imgui_impl_dx11.h">
+      <Filter>thirdparty\imgui\backend</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\backend\imgui_impl_win32.h">
+      <Filter>thirdparty\imgui\backend</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\nanosvg\nanosvg.h">
+      <Filter>thirdparty\nanosvg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\nanosvg\nanosvgrast.h">
+      <Filter>thirdparty\nanosvg</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\spotify\spotify.h">
+      <Filter>thirdparty\spotify</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\stb\stb_image.h">
+      <Filter>thirdparty\stb</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
